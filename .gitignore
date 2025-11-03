@@ -1,0 +1,26 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.sln
+
+# User-specific files
+*.log
+*.obj
+*.pdb
+*.suo
+*.user
+*.userprefs
+*.opensdf
+*.sdf
+*.cache
+*.db
+
+# Build artifacts
+Build/Android/
+Build/IOS/
+Build/Win64/
+Build/Win32/
